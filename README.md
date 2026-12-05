@@ -1,16 +1,23 @@
-## Hi there 👋
+                 [ CUSTOM BANNER ]
 
-<!--
-**mastacoda-98/mastacoda-98** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+          Hi, I'm Gurpreet Singh
+       CSE Undergraduate @ BIT Mesra
 
-Here are some ideas to get you started:
+    Competitive Programming | Backend Development
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+                 ABOUT ME
+    Building backend systems and exploring
+    open source development.
+
+                 TECH STACK
+    C++ | Java | Python | JavaScript
+    FastAPI | React | PostgreSQL | Docker
+
+                 FEATURED PROJECTS
+    EduSphere | Market_sim | Network Analyser
+
+                 GITHUB STATS
+    Stats card | Streak card | Languages
+
+                 CONNECT WITH ME
+    LinkedIn | LeetCode | Codeforces
