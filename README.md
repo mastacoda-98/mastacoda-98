@@ -4,7 +4,7 @@ CSE student at BIT Mesra, from Jamshedpur. I mostly build backend stuff in Pytho
 
 ## Contests
 
-- LeetCode: max rating 2130, best rank 277 in [Weekly Contest 492](https://leetcode.com/contest/weekly-contest-492/ranking/12/?region=global_v2)
+- LeetCode: max rating 2130,
 - Codeforces: Specialist, max rating 1465
 - 800+ problems solved on both
 
